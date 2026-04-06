@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Artístico | Presencia Online</title>
+    <meta name="description" content="Landing page oficial de artista: sobre mí, trayectoria y próximas presentaciones.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Alexander Caldes">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Portafolio Artístico | Presencia Online">
+    <meta property="og:description" content="Conoce la historia, el recorrido y las próximas presentaciones del artista.">
+    <meta property="og:locale" content="es_ES">
+    <meta name="theme-color" content="#f3ede6">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header class="site-header" role="banner">
+        <div class="brand" aria-label="Nombre artístico">Alexander Caldes</div>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#trayectoria">Trayectoria</a></li>
+                <li><a href="#proximas-presentaciones">Próximas presentaciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal" tabindex="-1">
+        <h1 class="sr-only">Sitio web oficial de Alexander Caldes</h1>
+
+        <section class="panel portada" id="inicio" aria-labelledby="titulo-bienvenida" aria-describedby="desc-bienvenida" role="region">
+            <div class="overlay" aria-hidden="true"></div>
+            <div class="panel-content">
+                <p class="eyebrow">Sitio oficial</p>
+                <h1 id="titulo-bienvenida">Bienvenidos al universo creativo de Alexander Caldes</h1>
+                <p id="desc-bienvenida">
+                    Un espacio para descubrir obras, procesos y escenarios donde el arte conecta con las personas.
+                </p>
+                <a class="cta" href="#proximas-presentaciones">Ver próximas fechas</a>
+            </div>
+        </section>
+
+        <section class="panel" id="sobre-mi" aria-labelledby="titulo-sobre-mi" role="region">
+            <div class="panel-content">
+                <h2 id="titulo-sobre-mi">Sobre mí</h2>
+                <p>
+                    Soy un artista enfocado en transformar experiencias cotidianas en piezas visuales y performativas.
+                    Mi trabajo fusiona sensibilidad, movimiento y narrativa para construir encuentros memorables.
+                </p>
+            </div>
+        </section>
+
+        <section class="panel" id="trayectoria" aria-labelledby="titulo-trayectoria" role="region">
+            <div class="panel-content">
+                <h2 id="titulo-trayectoria">Trayectoria</h2>
+                <p>
+                    He participado en exposiciones colectivas, residencias y festivales nacionales. A lo largo del
+                    tiempo he desarrollado una propuesta que dialoga entre lo íntimo y lo escénico.
+                </p>
+            </div>
+        </section>
+
+        <section class="panel" id="proximas-presentaciones" aria-labelledby="titulo-presentaciones" role="region">
+            <div class="panel-content">
+                <h2 id="titulo-presentaciones">Próximas presentaciones</h2>
+                <ul aria-label="Listado de presentaciones programadas">
+                    <li><strong><time datetime="2026-05-15">15 mayo</time>:</strong> Centro Cultural Horizonte, Madrid</li>
+                    <li><strong><time datetime="2026-06-02">02 junio</time>:</strong> Festival Escena Viva, Valencia</li>
+                    <li><strong><time datetime="2026-06-20">20 junio</time>:</strong> Espacio Abierto, Barcelona</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Pie de página">
+        <p>© 2026 Alexander Caldes. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
